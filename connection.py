@@ -4,7 +4,7 @@ database = mysql.connector.connect(
   host="localhost",
   user="root",
   password="",
-  database="kelompok 2 gacor kali"
+  database="gudang"
 )
 
 if database.is_connected():
